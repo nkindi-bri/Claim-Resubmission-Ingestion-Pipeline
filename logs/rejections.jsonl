@@ -1,0 +1,5 @@
+{"claim_id": "A125", "why": "missing_patient_id", "source_system": "alpha"}
+{"claim_id": "A126", "why": "status_not_denied", "source_system": "alpha"}
+{"claim_id": "B987", "why": "known_non_retryable", "source_system": "beta"}
+{"claim_id": "B989", "why": "status_not_denied", "source_system": "beta"}
+{"claim_id": "B990", "why": "missing_patient_id", "source_system": "beta"}

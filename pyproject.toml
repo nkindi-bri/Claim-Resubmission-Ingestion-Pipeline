@@ -1,0 +1,21 @@
+[project]
+name = "humaein-case1-pipeline"
+version = "0.1.0"
+description = "Claim resubmission ingestion pipeline (alpha CSV + beta JSON)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "python-multipart[api]>=0.0.20",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.23"]
+
+[project.scripts]
+claims-pipeline = "pipeline:main"
+
+[dependency-groups]
+dev = ["ruff>=0.5.0", "pytest>=8.0.0", "mypy>=1.8.0"]
+
+[tool.ruff]
+line-length = 100

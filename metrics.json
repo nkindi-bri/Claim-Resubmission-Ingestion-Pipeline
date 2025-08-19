@@ -1,0 +1,17 @@
+{
+  "total_processed": 9,
+  "by_source": {
+    "alpha": 5,
+    "beta": 4
+  },
+  "flagged_for_resubmission": 4,
+  "excluded": {
+    "status_not_denied": 2,
+    "missing_patient_id": 2,
+    "too_recent": 0,
+    "known_non_retryable": 1,
+    "ambiguous_non_retryable": 0,
+    "invalid_submitted_at": 0,
+    "malformed": 0
+  }
+}
